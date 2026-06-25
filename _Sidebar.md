@@ -4,6 +4,7 @@
 
 **Getting started**
 - [Getting Started](Getting-Started)
+- [First Campaign Checklist](First-Campaign-Checklist)
 - [The Retribution UI](The-Retribution-UI)
 - [Air Wing Configuration](Air-Wing-Configuration)
 - [Turn Zero](Turn-Zero)

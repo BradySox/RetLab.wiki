@@ -12,9 +12,9 @@ the 414th's intelligence, reconnaissance, electronic-warfare, search-and-rescue,
 air-defense, and quality-of-life work on top.
 
 > **New here?** Start with **[Getting Started](Getting-Started)**, then read
-> **[Air Wing Configuration](Air-Wing-Configuration)**, **[Turn Zero](Turn-Zero)**, and
-> **[Your First Operation](Your-First-Operation)**. If you already know upstream Retribution,
-> jump to **[What's Different in the 414th Fork](414th-Fork-Overview)**.
+> **[First Campaign Checklist](First-Campaign-Checklist)**, **[Air Wing Configuration](Air-Wing-Configuration)**,
+> **[Turn Zero](Turn-Zero)**, and **[Your First Operation](Your-First-Operation)**. If you already
+> know upstream Retribution, jump to **[What's Different in the 414th Fork](414th-Fork-Overview)**.
 
 This wiki is modeled on the upstream Retribution wiki — same topics, brought up to date and
 adapted to how this fork actually plans and flies a campaign.
@@ -24,6 +24,7 @@ adapted to how this fork actually plans and flies a campaign.
 ## Getting started
 
 - **[Getting Started](Getting-Started)** — what Retribution is, install, first launch.
+- **[First Campaign Checklist](First-Campaign-Checklist)** — the short path from install to a completed Turn 1.
 - **[The Retribution UI](The-Retribution-UI)** — a tour of the map, toolbar, and panels.
 - **[Air Wing Configuration](Air-Wing-Configuration)** — set up your squadrons and aircraft.
 - **[Turn Zero](Turn-Zero)** — the special first turn.
