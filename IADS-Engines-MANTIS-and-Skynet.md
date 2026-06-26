@@ -12,11 +12,10 @@ in this fork — see [Air Defense and the Air War](Air-Defense-and-the-Air-War) 
 414Ret ships **two** engines. You pick one when you create a campaign, on the Mission Generator
 settings page.
 
-> **In-game-pass status:** MANTIS is the default for new campaigns and its high-risk G6 pass
-> **passed on 2026-06-24**: engine routing, network startup, and the comms/power C2 degradation
-> layer all ran in-game without MANTIS re-enabling degraded networked SAMs. A lower-risk
-> human-flown emissions-control eyeball still remains. Skynet is still selectable and existing
-> saves keep whichever engine they were created with.
+> **In-game-pass status:** MANTIS is the default but its core networking pass (checklist G6) is
+> **partial** — a C2 regression was found and fixed; it still needs a re-fly on a zone-node map.
+> Skynet is the long-standing, flight-proven engine. If you want maximum stability today, Skynet
+> is the conservative choice.
 
 ---
 
@@ -71,8 +70,8 @@ near it, with per-unit tuning (go-live range, HARM-detection chance, autonomous 
 off). That explicit per-unit control is where Skynet is still richer than MANTIS's
 inferred-by-type approach.
 
-Skynet stays selectable as the long-standing fallback if you prefer its explicit per-unit graph
-or are continuing an older campaign that already uses it.
+Skynet stays selectable as the conservative, flight-proven fallback while MANTIS finishes its
+in-game passes.
 
 ---
 
@@ -88,8 +87,8 @@ This is a general **engine capability**, not a one-campaign trick — the *Germa
 campaign's "real buildings as IADS nodes" is just the most visible consumer of it. Skynet models
 this graph natively. MANTIS has no native comms/power graph, so the fork **rebuilds the
 degradation behavior as an event-driven layer over MANTIS**, reusing the same Python IADS graph,
-so that campaigns get the same advanced-IADS behavior on either engine. This C2 layer is part of
-the G6 pass noted above.
+so that campaigns get the same advanced-IADS behavior on either engine. (This C2 layer is part of
+the partial in-game pass noted above.)
 
 ---
 
@@ -100,8 +99,8 @@ the G6 pass noted above.
 - **Existing campaigns keep whichever engine they were created with** — there's a save-state pin,
   so loading an older campaign never silently switches engines under you. That's why a campaign
   started before the MANTIS default stays on Skynet.
-- New campaigns default to **MANTIS**; switch to **Skynet** in the dropdown if you specifically
-  want the older explicit-graph engine.
+- New campaigns default to **MANTIS**; switch to **Skynet** in the dropdown if you'd rather fly
+  the flight-proven engine while MANTIS finishes validation.
 
 The engine affects only **newly generated missions** for that save; it changes nothing about how
 you plan packages day to day beyond the SEAD/DEAD guidance above.
