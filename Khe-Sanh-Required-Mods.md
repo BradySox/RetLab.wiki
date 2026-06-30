@@ -57,15 +57,7 @@ mission — a missing one means the mission won't load / you fail the integrity 
 | **OH-6A Cayuse + Vietnam Asset Pack** — tobi-be | The OH-6 scout helo and its bundled period assets | [github.com/tobi-be/DCS-OH-6A](https://github.com/tobi-be/DCS-OH-6A) |
 | **OV-10A Bronco** — Split-Air team | The FAC(A) "Covey" bird (a **flyable** seat — see §2) | [Forum thread](https://forum.dcs.world/topic/307951-ov-10a-bronco-mod-by-split-air-teamand-more/) |
 | **Community A-4E-C Skyhawk** | The carrier Skyhawk (a **flyable** seat — see §2) | [GitHub](https://github.com/Community-A-4E/community-a4e-c) · [releases](https://heclak.github.io/community-a4e-c/) |
-| **A-6E Intruder** — CorsairCat | The Naval-2 anti-armor Strike bird (**AI** — see §3) | [github.com/CorsairCat/DCS-A-6E-Intruder](https://github.com/CorsairCat/DCS-A-6E-Intruder) |
-| **C-130J-30 Super Hercules** — Anubis | The Niagara airlift lifeline (**AI** — see §3) | [Forum thread](https://forum.dcs.world/topic/252075-dcs-super-hercules-mod-by-anubis/) |
-| **F-111C Aardvark** — Warpigs | Deep-strike **AI** the blue faction can field as reinforcements | [Forum thread](https://forum.dcs.world/topic/352553-f-111c-mod-update/) |
-| **VSN aircraft collection** | Period AI jets (VSN F-100/F-105/F-4 family) the factions can field as reinforcements | [VSN mods thread](https://forum.dcs.world/topic/147247-vsn-flyable-aircraft-mods/) |
 
-> ℹ️ **Why the F-111C / VSN set is on the required list.** The starting squadrons don't include
-> them, but the factions can spawn them as **reinforcements** as the campaign runs — and the moment
-> one lands in a generated mission, every client needs it. Install them up front so a later turn
-> doesn't lock someone out.
 >
 > All of the above install into `Saved Games\DCS\Mods\aircraft\` (aircraft) or `...\Mods\tech\`
 > (asset packs) — follow each mod's own readme if it differs.
@@ -84,14 +76,12 @@ is **AI** (see §3 and the VWV note below).
 | **F-4E-45MC Phantom II** | Tbilisi Strike | **Paid module** — [DCS: F-4E Phantom II](https://www.digitalcombatsimulator.com/en/products/planes/phantom/) (Heatblur) |
 | **F-100D Super Sabre** | Tbilisi CAS | **Paid module** — [DCS: F-100D Super Sabre](https://www.digitalcombatsimulator.com/en/products/planes/f-100d/) (Grinnelli Designs) |
 | **UH-1H Iroquois** | Air Assault / medevac / resupply | **Paid module** — [DCS: UH-1H Huey](https://www.digitalcombatsimulator.com/en/products/helicopters/uh-1h/) (Eagle Dynamics) |
+C 130 
 
 > Only **two** of the campaign's mod aircraft are genuinely **player-flyable** — the **OV-10A** and
 > the **A-4E-C** (both free, already in §1). The three fast/rotary seats below them are full **paid
 > DCS store modules** — and you only need the module to pilot that seat yourself; AI and other
-> players' copies load fine for everyone. **Every other mod aircraft in this campaign is AI-only**
-> (see §3) — the A-6E, C-130, F-111C, the VSN family and all the VWV birds are mods you *install*
-> but don't *fly*.
-
+> players' copies load fine for everyone.
 ---
 
 ## 3 · Comes with DCS / AI-only — *no action*
@@ -107,10 +97,6 @@ the **F-8E Crusader**, **A-1H Skyraider**, **RF-101B Voodoo** & **RA-5C Vigilant
 O-1 Bird Dog, CH-46D Sea Knight and SH-2F Seasprite. They populate the war as **AI** — you don't
 fly these in this campaign even though they appear on the role cards as *roles*.
 
-**Other AI mod aircraft (installed in §1, but AI-only — not player seats):** the **A-6E Intruder**
-(CorsairCat), **C-130J-30** (Anubis), **F-111C** (Warpigs) and the **VSN** F-100/F-105/F-4 family.
-You install these as required mods because the mission / reinforcements spawn them, but they fly as
-**AI** — there's no cockpit to take in this campaign.
 
 **Red side (NVA) is all AI:** the **Mi-8MTV2** (a paid ED module, but red AI here — blue players
 never need to own it) and the VWV **MiG-17F**.
@@ -125,14 +111,9 @@ never need to own it) and the VWV **MiG-17F**.
 
 - **Aircraft mods → `Saved Games\DCS\Mods\aircraft\`**; **asset packs → `...\Mods\tech\`** (each
   mod's readme is authoritative if it differs).
-- Use a mod manager (**OvGME** or **DCS-Mod-Manager**) so you can disable the whole Vietnam set when
-  you play other servers and re-enable it for op night. Loose mods left in `Saved Games` can trip
-  the integrity check on some MP servers.
 - **Match versions across the squadron.** Everyone runs the **same VWV / CurrentHill / mod
   versions** — a mismatch shows up as missing or wrong units mid-mission. Pin the versions in your
   squadron's pre-op post.
-- Launch **Retribution before DCS**, then generate and fly the mission as normal
-  (see [Getting Started](Getting-Started)).
 
 ---
 
@@ -144,14 +125,12 @@ never need to own it) and the VWV **MiG-17F**.
 |---|---|
 | **FAC(A)** (OV-10A) | nothing — free mod, already in §1 |
 | **Carrier Strike / CAS** (A-4E) | nothing — free mod, already in §1 |
-| **Tbilisi Strike** (F-4E-45MC) | the **paid** Heatblur **F-4E** module |
+| **Tbilisi CAS** (F-4E-45MC) | the **paid** Heatblur **F-4E** module |
 | **Tbilisi CAS** (F-100D) | the **paid** Grinnelli **F-100D** module |
-| **Air Assault / medevac** (UH-1H) | the **paid** ED **UH-1H Huey** module |
+| **CSAR / medevac** (UH-1H) | the **paid** ED **UH-1H Huey** module |
+| **CSAR / KING** (C-130)
 
-> Many roles on the kneeboard cards are flown by **AI** in this campaign — there's no player seat to
-> grab and nothing extra to install beyond §1: **Sandy A-1H**, **BARCAP F-8E**, **photo-recon
-> RF-101B/RA-5C** (VWV birds), plus **Naval-2 strike A-6E**, **airlift C-130J-30** and **deep-strike
-> F-111C** (AI mods). The only player seats are the five in §2.
+
 
 ---
 
