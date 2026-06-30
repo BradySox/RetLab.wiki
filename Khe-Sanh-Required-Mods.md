@@ -17,7 +17,7 @@ Everyone on the server needs all of these.
 | Mod / pack | Author | What it adds | Download |
 |---|---|---|---|
 | Vietnam War Vessels (VWV) v3.2.0 | Tetet | Yankee Station ships + period **AI** aircraft (F-8E, A-1H, RF-101B, RA-5C, EC-121D, MiG-17F, MiG-21MF) | [Forum thread](https://forum.dcs.world/topic/338387-tetets-vietnam-war-vessels/) · [GitHub releases](https://github.com/tspindler-cms/tetet-vwv/releases) |
-| Russian Military Assets Pack (Russia pack v2.0.1, 2026-03-14) | CurrentHill | NVA ground OOB: `[CH]` T-54 & PT-76 armor, ASU-85, ZSU/AAA guns, SA-2/SA-3 | [currenthill.com/russia](https://www.currenthill.com/russia) |
+| Russian Military Assets Pack (Russia pack v2.0.1, 2026-03-14) | CurrentHill | NVA ground OOB: `[CH]` T-54 & PT-76 armor, ASU-85, ZSU/AAA guns, SA-2/SA-3 | [https://drive.google.com/drive/folders/1P0sF9DE8DJl2z051xVb7UT8JNduQfjLC) |
 | OH-6A Cayuse + Vietnam Asset Pack v1.2 | Tobi & EightBall | The OH-6 scout helo, plus the period jeeps/trucks (`vap_*`) that show up even on turns the OH-6 itself isn't flying | [github.com/tobi-be/DCS-OH-6A](https://github.com/tobi-be/DCS-OH-6A) |
 | OV-10A Bronco v1.24 | Split-Air Team | FAC(A) "Covey" / light CAS, **flyable** | [Forum thread](https://forum.dcs.world/topic/307951-ov-10a-bronco-mod-by-split-air-teamand-more/) |
 | Community A-4E-C Skyhawk v2.3 | Community A-4E Project | Carrier Strike/CAS, **flyable** | [GitHub](https://github.com/Community-A-4E/community-a4e-c) · [releases](https://github.com/heclak/community-a4e-c/releases) |
