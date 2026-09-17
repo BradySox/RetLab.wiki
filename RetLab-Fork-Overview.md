@@ -1,14 +1,14 @@
-# What's Different in the 414th Fork
+# What's Different in RetLab Fork
 
-414Ret is the 414th Joint Fighter Group's build of DCS Retribution. Everything upstream does
+RetLab is the RetLab's build of DCS Retribution. Everything upstream does
 still works; this page maps what the fork adds, with links to the full pages.
 
 If you have never used Retribution, read [Getting Started](Getting-Started) first — this page
 assumes you know the turn loop.
 
-The build tracks upstream's `dev` branch plus the 414th feature set and selected upstream fixes.
+The build tracks upstream's `dev` branch plus RetLab feature set and selected upstream fixes.
 Windows releases publish automatically to the rolling
-[latest build](https://github.com/BradySox/414Ret/releases/tag/latest).
+[latest build](https://github.com/BradySox/RetLab/releases/tag/latest).
 
 ---
 
@@ -124,7 +124,7 @@ Full detail: [Air Defense and the Air War](Air-Defense-and-the-Air-War).
 - Missile batteries generate with a support park in the faction's own kit.
 - Carrier comms match the hull, Navy jets wear sequential squadron modexes, and the deck carries
   dressing placed clear of every spot and catapult.
-- Civilian traffic and the 414th-tuned Splash Damage 3 build.
+- Civilian traffic and the RetLab-tuned Splash Damage 3 build.
 
 ---
 
@@ -137,7 +137,7 @@ Full detail: [Air Defense and the Air War](Air-Defense-and-the-Air-War).
 - The [unified map layers panel](The-Retribution-UI) replaces both stock Leaflet controls
   with one grouped, collapsible control, preset views (Default / SEAD / Recon / Clean) and
   remembered choices.
-- The [kneeboard deck](Kneeboards) is the stock deck with 414th content folded in — a BLUF on
+- The [kneeboard deck](Kneeboards) is the stock deck with RetLab content folded in — a BLUF on
   Mission Info, the fuel ladder in the flight plan, a SITREP page, threat cards, and custom
   image import per campaign.
 - The Payload tab saves **per-aircraft flight defaults** (fuel, spawn type, aircraft options)
@@ -160,7 +160,7 @@ Full detail: [Air Defense and the Air War](Air-Defense-and-the-Air-War).
   new-game mod toggles — see [Custom Factions](Custom-Factions).
 - The **settings dialog** is reorganised into focused pages with one-click difficulty presets
   (Casual / Normal / Veteran / Ace), a search filter, an "only changed" view, and a dedicated
-  414th Features page. Existing campaigns migrate automatically.
+  RetLab Features page. Existing campaigns migrate automatically.
 - Each squadron spawns under its **own DCS nation** with nation-aware pilot names — see
   [Squadrons and Pilots](Squadrons-and-Pilots).
 
